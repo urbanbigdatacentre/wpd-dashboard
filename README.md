@@ -34,6 +34,18 @@ To stop the development server:
 CTRL + C
 ```
 
+## Run with Docker
+
+Builds the production app and runs it on http://localhost:3000, reading data from the Azure API.
+
+```bash
+cp .env.example .env   # then fill in MAPBOX_TOKEN and WEATHER_API_TOKEN
+docker compose up --build
+```
+
+The tokens are read at build time, so rebuild (`docker compose up --build`) after changing `.env`.
+Stop it with `docker compose down`.
+
 ## Production setup
 
 ### New Deployment
