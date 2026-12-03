@@ -24,6 +24,10 @@ export default {
         "en": "Accessibility",
         "br": "Acessibilidade"
       },
+      "deleteAccount": {
+        "en": "Delete your account",
+        "br": "Excluir sua conta"
+      },
       "navButton": {
         "en": "Join the project",
         "br": "Junte-se ao Projeto"
@@ -747,6 +751,66 @@ export default {
         "en": "Loading Flood Hazard Areas",
         "br": "Carregando áreas sucetíveis a inundação"
       }
+    }
+  },
+  // Verbatim from https://www.ubdc.ac.uk/waterproofing-data/delete-account; keep both in sync.
+  // Each paragraph or item is a list of segments: a string, {text, bold} or {text, href}.
+  "deleteAccountPage": {
+    "title": {
+      "en": "Dados à Prova d'Água: delete your account",
+      "br": "Dados à Prova d'Água: excluir sua conta"
+    },
+    "intro": {
+      "en": ["This page explains how to request deletion of your account in the ", {"text": "Dados à Prova d'Água", "bold": true}, " app (Android, Google Play), published by ", {"text": "Dados à Prova D'água", "bold": true}, ". Requests are handled by the app's developer. The Urban Big Data Centre (University of Glasgow) hosts this page."],
+      "br": ["Esta página explica como pedir a exclusão da sua conta no aplicativo ", {"text": "Dados à Prova d'Água", "bold": true}, " (Android, Google Play), publicado por ", {"text": "Dados à Prova D'água", "bold": true}, ". Os pedidos são atendidos pelo desenvolvedor do aplicativo. O Urban Big Data Centre (Universidade de Glasgow) hospeda esta página."]
+    },
+    "howToHeading": {
+      "en": "How to request deletion",
+      "br": "Como pedir a exclusão"
+    },
+    "howToSteps": {
+      "en": [
+        ["Email ", {"text": "dadosaprovadagua.wpd@gmail.com", "href": "mailto:dadosaprovadagua.wpd@gmail.com?subject=Delete%20Dados%20%C3%A0%20Prova%20d'%C3%81gua%20account"}, " with the subject \"Delete Dados à Prova d'Água account\"."],
+        ["Include the phone number you registered with and your username."],
+        ["We may ask for the answer to your security question to confirm the account is yours."],
+        ["We confirm the deletion by email within 5 days."]
+      ],
+      "br": [
+        ["Envie um e-mail para ", {"text": "dadosaprovadagua.wpd@gmail.com", "href": "mailto:dadosaprovadagua.wpd@gmail.com?subject=Excluir%20conta%20Dados%20%C3%A0%20Prova%20d'%C3%81gua"}, " com o assunto \"Excluir conta Dados à Prova d'Água\"."],
+        ["Informe o número de telefone usado no cadastro e o seu apelido de usuário."],
+        ["Podemos pedir a resposta à sua pergunta de segurança para confirmar que a conta é sua."],
+        ["Confirmamos a exclusão por e-mail em até 5 dias."]
+      ]
+    },
+    "deletedHeading": {
+      "en": "What is deleted",
+      "br": "O que é excluído"
+    },
+    "deletedItems": {
+      "en": [
+        ["Registration data: username, phone number, password, date of birth, gender, state, city, institution type, name and role, security question and answer."],
+        ["The link between you and the observations you submitted (rain, rivers, rain gauges, flooded areas, photos and location)."]
+      ],
+      "br": [
+        ["Dados do cadastro: apelido de usuário, número de telefone, senha, data de nascimento, gênero, estado, cidade, tipo, nome e vínculo de instituição, pergunta e resposta de segurança."],
+        ["A vinculação entre você e as observações que você enviou (chuva, rios, pluviômetros, áreas alagadas, fotos e localização)."]
+      ]
+    },
+    "keptHeading": {
+      "en": "What is kept",
+      "br": "O que é mantido"
+    },
+    "keptItems": {
+      "en": [
+        ["Submitted observations may be kept anonymously, with no link to you, for flood research, as set out in the Terms of Use and the LGPD (Law 13.709/2018)."]
+      ],
+      "br": [
+        ["As observações enviadas podem ser mantidas de forma anônima, sem ligação com você, para fins de pesquisa sobre enchentes, conforme os Termos de Uso e a LGPD (Lei 13.709/2018)."]
+      ]
+    },
+    "seeAlso": {
+      "en": ["See also the ", {"text": "app's privacy policy", "href": "https://docs.google.com/document/d/1SbFdr4puNADrD-WE1JVSXQTZ9ww2hHj4/edit"}, " (in Portuguese). You can also exercise your rights under the LGPD through FGV's ", {"text": "Personal Data Protection portal", "href": "https://portal.fgv.br/etica-e-conformidade/protecao-de-dados-pessoais"}, " (in Portuguese)."],
+      "br": ["Leia também a ", {"text": "política de privacidade do aplicativo", "href": "https://docs.google.com/document/d/1SbFdr4puNADrD-WE1JVSXQTZ9ww2hHj4/edit"}, ". Você também pode exercer seus direitos previstos na LGPD pelo portal de ", {"text": "Proteção de Dados Pessoais da FGV", "href": "https://portal.fgv.br/etica-e-conformidade/protecao-de-dados-pessoais"}, "."]
     }
   }
 }
