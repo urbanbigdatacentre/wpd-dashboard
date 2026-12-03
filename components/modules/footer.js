@@ -23,6 +23,7 @@ const Footer = ({ toggleLanguage }) => {
                     <Link passHref href={`https://ubdc.ac.uk/privacy-and-cookies/`}><FooterText sx={{textDecoration: `underline`, textAlign: `left`, cursor: `pointer`, marginRight: (theme) => (theme.spacing(3))}}>{uiText.global.labels.privacyAndCookies[toggleLanguage.language].toUpperCase()}<span className={'bluePunctuation'}>.</span></FooterText></Link>
                     <Link passHref href={`https://ubdc.ac.uk/about-ubdc/get-in-touch/`}><FooterText sx={{textDecoration: `underline`, textAlign: `left`, cursor: `pointer`, marginRight: (theme) => (theme.spacing(3))}}>{uiText.global.labels.contactUs[toggleLanguage.language].toUpperCase()}<span className={'bluePunctuation'}>.</span></FooterText></Link>
                     <Link passHref href={`https://ubdc.ac.uk/accessibility/`}><FooterText sx={{textDecoration: `underline`, textAlign: `left`, cursor: `pointer`, marginRight: (theme) => (theme.spacing(3))}}>{uiText.global.labels.accessibility[toggleLanguage.language].toUpperCase()}<span className={'bluePunctuation'}>.</span></FooterText></Link>
+                    <Link passHref href={'/delete-account'}><FooterText sx={{textDecoration: `underline`, textAlign: `left`, cursor: `pointer`, marginRight: (theme) => (theme.spacing(3))}}>{uiText.global.labels.deleteAccount[toggleLanguage.language].toUpperCase()}<span className={'bluePunctuation'}>.</span></FooterText></Link>
                 </GeneralLinkFlexBox>
             </FooterFlexBox>
             <FooterFlexBox sx={{width: `100%`, alignItems: `flex-end`}}>
