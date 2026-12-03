@@ -1,0 +1,11 @@
+services:
+  dashboard:
+    build:
+      context: .
+      args:
+        MAPBOX_TOKEN: ${MAPBOX_TOKEN:?set MAPBOX_TOKEN in .env}
+        WEATHER_API_TOKEN: ${WEATHER_API_TOKEN:?set WEATHER_API_TOKEN in .env}
+        NEXT_PUBLIC_GOOGLE_ANALYTICS: ${NEXT_PUBLIC_GOOGLE_ANALYTICS:-}
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
